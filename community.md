@@ -36,6 +36,8 @@
 
 关于参与社区的其它细节，你可以继续阅读wiki里的其它章节。
 
+![](images/community-flow.png)
+
 --------------------
 更多交流
 ![](images/contactus.jpg)
