@@ -21,5 +21,3 @@
 PaaS平台：https://github.com/Tencent/bk-PaaS
 
 标准运维：https://github.com/Tencent/bk-sops
-
-故障自愈：https://github.com/Tencent/bk-fta-solutions
