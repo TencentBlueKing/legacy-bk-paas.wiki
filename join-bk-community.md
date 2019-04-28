@@ -1,7 +1,7 @@
 # 参与蓝鲸开源
 
 ## 图解快速共建蓝鲸开源项目
-![](images/join-bk-community.png)
+![](images/join-bk-community.jpg)
 
 ## 1. 搭建部署蓝鲸社区版
 
