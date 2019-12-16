@@ -9,7 +9,7 @@
 
 1、腾讯蓝鲸是一个体系化产品，需要各产品整体配合使用，才能发挥最大的功能价值；
 
-2、社区版中，目前开源的产品有：配置平台、PaaS平台、标准运维、故障自愈；
+2、社区版中，目前开源的产品有：配置平台、PaaS平台、标准运维、容器管理平台；
 
 3、配置平台、PaaS平台可以作为原子平台单独部署使用；
 
@@ -21,3 +21,5 @@
 PaaS平台：https://github.com/Tencent/bk-PaaS
 
 标准运维：https://github.com/Tencent/bk-sops
+
+容器管理平台：https://github.com/Tencent/bk-bcs
