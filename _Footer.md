@@ -1,9 +1,8 @@
 ### 腾讯蓝鲸智云
 
 腾讯蓝鲸智云是腾讯对外开放的一套支持私有化部署、永久免费的运维解决方案。该体系包含CMDB管理、作业脚本执行、流程编排、日志检索、监控告警、故障自愈、微服务容器管理以及持续集成(CI)等能力，助力企业技术人员快速构建一体化运维支撑以及研发效能提升的能力，推动企业数字化转型。
+<img width="2893" alt="blueking" src="https://github.com/TencentBlueKing/legacy-bk-paas/assets/30256396/77c67e15-76d1-496b-852c-ef753564510a">
 
-
-![](images/blueking.png)
 
 ### 说明：
 
